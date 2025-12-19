@@ -12,6 +12,8 @@ A responsive product preview card component that includes a category, product na
 
 ### Live site
 
+-https://biruchenko.github.io/product-preview-card-component/
+
 ### Built with
 
 - Semantic HTML5 markup
